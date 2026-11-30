@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.shivanshmehendiratta/groundsocial",
   "title": "Groundsocial",
-  "description": "Public social and web data from 77 platforms (Reddit, X, TikTok, YouTube, Google...) as JSON.",
-  "version": "1.0.0",
+  "description": "Public social and web data from 80+ platforms (Reddit, X, TikTok, YouTube, Google...) as JSON.",
+  "version": "1.0.1",
   "websiteUrl": "https://groundsocial.dev",
   "repository": {
     "url": "https://github.com/shivanshmehendiratta/groundsocial-mcp",

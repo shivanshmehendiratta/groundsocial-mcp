@@ -1,0 +1,23 @@
+{
+  "name": "groundsocial",
+  "version": "1.0.0",
+  "description": "Public social and web data (Reddit, X, TikTok, Instagram, YouTube, Google, Hacker News and 75 more platforms) as JSON, over Groundsocial's hosted MCP server.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "groundsocial": {
+      "httpUrl": "https://api.groundsocial.dev/mcp?platforms=reddit,x,tiktok,instagram,youtube,google,hackernews",
+      "headers": {
+        "Authorization": "Bearer ${GROUNDSOCIAL_API_KEY}"
+      },
+      "timeout": 60000
+    }
+  },
+  "settings": [
+    {
+      "name": "Groundsocial API key",
+      "description": "Your Groundsocial API key (starts with gs_live_). Get one with 100 free credits, no card, at https://groundsocial.dev/app/sign-in?new=1",
+      "envVar": "GROUNDSOCIAL_API_KEY",
+      "sensitive": true
+    }
+  ]
+}

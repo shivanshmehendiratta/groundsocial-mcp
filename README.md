@@ -4,7 +4,7 @@
 
 [![Groundsocial MCP connector](https://glama.ai/mcp/connectors/io.github.shivanshmehendiratta/groundsocial/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.shivanshmehendiratta/groundsocial)
 
-Public social and web data for your AI agent, over MCP. One key, one credit balance, 77 platforms and 580+ read-only
+Public social and web data for your AI agent, over MCP. One key, one credit balance, 80+ platforms and 580+ read-only
 tools: Reddit, X, TikTok, Instagram, YouTube, LinkedIn, Bluesky, Threads, Hacker News, GitHub, Google Search, Amazon,
 App Store, Google Play, Spotify, Twitch, Trustpilot, Zillow and more. Every response keeps the platform's own JSON shape
 (Reddit Things and Listings, X API v2 objects, YouTube Data API resources), so there is no new schema to learn.
@@ -109,6 +109,18 @@ Leave out `headers` to sign in with OAuth instead.
   }
 }
 ```
+
+### Gemini CLI
+
+This repo is a Gemini CLI extension. It connects Reddit, X, TikTok, Instagram, YouTube, Google and Hacker News
+(157 tools) and asks for your key once:
+
+```bash
+gemini extensions install https://github.com/shivanshmehendiratta/groundsocial-mcp
+```
+
+To connect other platforms, edit `?platforms=` in `gemini-extension.json` (ids are in
+[the platform list](https://api.groundsocial.dev/v1/platforms)).
 
 ### Windsurf, Zed and other clients
 
