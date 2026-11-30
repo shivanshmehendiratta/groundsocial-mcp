@@ -20,6 +20,11 @@ our infrastructure; there is nothing to install.
 
 ## Connect
 
+[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=groundsocial&config=eyJ1cmwiOiJodHRwczovL2FwaS5ncm91bmRzb2NpYWwuZGV2L21jcD9wbGF0Zm9ybXM9cmVkZGl0LHlvdXR1YmUsaGFja2VybmV3cyJ9)
+[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Groundsocial-0098FF?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=groundsocial&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.groundsocial.dev%2Fmcp%3Fplatforms%3Dreddit%2Cyoutube%2Chackernews%22%7D)
+
+Both buttons connect Reddit, YouTube and Hacker News (67 tools) and sign in with OAuth; change `?platforms=` for others.
+
 Get a key at [groundsocial.dev/app](https://groundsocial.dev/app/sign-in?new=1) (keys start with `gs_live_`), or use
 OAuth in clients that support it and skip the key.
 
