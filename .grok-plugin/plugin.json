@@ -1,0 +1,14 @@
+{
+  "name": "groundsocial",
+  "version": "1.0.1",
+  "description": "Public social and web data as JSON through Groundsocial's hosted MCP server: Reddit, X, YouTube, TikTok, Instagram, Google Search and Hacker News by default, 80+ platforms in all. Read-only. Sign in with OAuth on first connect, or use an API key.",
+  "author": {
+    "name": "Groundsocial",
+    "url": "https://groundsocial.dev"
+  },
+  "homepage": "https://groundsocial.dev/docs/mcp",
+  "repository": "https://github.com/shivanshmehendiratta/groundsocial-mcp",
+  "license": "MIT",
+  "keywords": ["groundsocial", "groundsocial mcp", "groundsocial api"],
+  "logo": "assets/logo.svg"
+}

@@ -127,6 +127,12 @@ gemini extensions install https://github.com/shivanshmehendiratta/groundsocial-m
 To connect other platforms, edit `?platforms=` in `gemini-extension.json` (ids are in
 [the platform list](https://api.groundsocial.dev/v1/platforms)).
 
+### Grok Build
+
+This repo is also a Grok Build plugin (`.grok-plugin/plugin.json` and `.mcp.json`). It connects the same seven
+platforms as the Gemini extension, signs in with OAuth on first connect, and ships the agent skill in
+[`skills/groundsocial`](skills/groundsocial/SKILL.md).
+
 ### Windsurf, Zed and other clients
 
 Any client that speaks Streamable HTTP can use the URL above with an `Authorization: Bearer <key>` header. Clients

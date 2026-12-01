@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "groundsocial": {
+      "type": "http",
+      "url": "https://api.groundsocial.dev/mcp?platforms=reddit,x,youtube,tiktok,instagram,google,hackernews"
+    }
+  }
+}
