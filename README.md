@@ -240,8 +240,8 @@ dashboard. Details: [groundsocial.dev/pricing](https://groundsocial.dev/pricing)
 ## For agents
 
 - [llms.txt](https://groundsocial.dev/llms.txt) and [SKILL.md](https://groundsocial.dev/SKILL.md)
-- Agents can sign themselves up: `POST https://api.groundsocial.dev/v1/agent/signup` returns a key
-  ([docs](https://groundsocial.dev/docs/authentication#agent-self-signup)).
+- With the user's explicit OK, an agent can create the account for them: `POST https://api.groundsocial.dev/v1/agent/signup`
+  returns a key ([docs](https://groundsocial.dev/docs/authentication#agent-self-signup)). Otherwise send the user to the sign-in page.
 - Errors say what to do next: every error has a `code`, a `hint` and a `retryable` flag.
 - The `utility_*` tools are free: endpoint search, plain-words task planning and cost estimates.
 
